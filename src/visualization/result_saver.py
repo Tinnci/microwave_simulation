@@ -199,7 +199,7 @@ class ResultSaver:
             np.savetxt(f"{save_path}_sweep_{param_name}.csv",
                       np.column_stack((param_values, result_values)),
                       delimiter=",", header=f"{param_name},优化目标值",
-                      comments="")
+                      comments="", encoding="utf-8")
         except (OSError, ValueError) as e:
             raise OSError(f"保存参数扫描结果失败: {str(e)}")
 

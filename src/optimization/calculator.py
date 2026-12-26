@@ -107,10 +107,10 @@ class CalculationParameters:
             CalculationParameters: 参数对象
         """
         # 确保数值类型的字段被转换为浮点数
-        freq = float(data["freq"]) if isinstance(data["freq"], (str, float)) else 0.0
-        z0 = float(data["z0"]) if isinstance(data["z0"], (str, float)) else 0.0
-        z_load_real = float(data["z_load_real"]) if isinstance(data["z_load_real"], (str, float)) else 0.0
-        z_load_imag = float(data["z_load_imag"]) if isinstance(data["z_load_imag"], (str, float)) else 0.0
+        freq = float(data["freq"]) if isinstance(data["freq"], (str, int, float)) else 0.0
+        z0 = float(data["z0"]) if isinstance(data["z0"], (str, int, float)) else 0.0
+        z_load_real = float(data["z_load_real"]) if isinstance(data["z_load_real"], (str, int, float)) else 0.0
+        z_load_imag = float(data["z_load_imag"]) if isinstance(data["z_load_imag"], (str, int, float)) else 0.0
 
         return cls(
             freq=freq,

@@ -52,6 +52,7 @@ jobs:
     - name: Run unit tests
       env:
         MPLBACKEND: Agg
+        PYTHONUTF8: "1"
       run: |
         .venv\Scripts\pytest tests/unit/ --cov=src --cov-report=xml
 
