@@ -123,4 +123,4 @@ microwave_simulation/
 
 ## 许可证
 
-MIT License 
+[MIT + No Capture License (MITNC-1.1)](../LICENSE) 
